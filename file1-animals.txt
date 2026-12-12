@@ -3,3 +3,8 @@ lion
 giraffe
 cheetha
 
+======== birds ========
+sparrow
+pecock
+parrot
+penguin
