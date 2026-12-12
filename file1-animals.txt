@@ -8,3 +8,9 @@ sparrow
 pecock
 parrot
 penguin
+
+======== pet animals ========
+dog
+cat
+rat
+snake
